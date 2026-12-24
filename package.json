@@ -1,0 +1,36 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "React Learning",
+  "keywords": [
+    "React"
+  ],
+  "homepage": "https://github.com/souravgituser/reactStudy#readme",
+  "bugs": {
+    "url": "https://github.com/souravgituser/reactStudy/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/souravgituser/reactStudy.git"
+  },
+  "license": "ISC",
+  "author": "Sourav Sarkar",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@lezer/json": "^1.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "vite": "^8.4.4"
+  }
+}

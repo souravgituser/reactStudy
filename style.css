@@ -1,4 +1,94 @@
-#heading {
-    color: red;
-    font-size: 3rem;
+body {
+    padding: 0;
+    margin: 0;
+}
+.headerMain {
+    border-bottom: 1px solid #ccc;
+}
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1350px;
+    width: 100%;
+    margin: 0 auto;
+}
+.logo-container {
+    max-width: 120px;
+
+}
+.logo-container img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+.nav-items ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+.nav-items ul li{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.searchWrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.restaurantList {
+    max-width: 1350px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+.restaurantCard {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: 10px;
+}
+.restaurantCard img {
+    max-width: 100%;
+    height: auto;
+    border-radius:  8px 8px 0 0;
+    vertical-align: middle;
+    width: 100%;
+}
+.restaurantDetails {
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius:  0 0 8px 8px;
+}
+.restaurantCard h2 {
+    font-size: 20px;
+    margin: 0px 0 5px;
+    font-family: Arial, sans-serif;
+}
+.restaurantCard .rating {
+    font-size: 16px;
+    color: #ff9900;
+    margin-bottom: 5px;
+}
+.restaurantCard .cuisine {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+.restaurantCard .price {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+.restaurantCard .deliveryTime {
+    font-size: 14px;
+    color: #666;
 }
